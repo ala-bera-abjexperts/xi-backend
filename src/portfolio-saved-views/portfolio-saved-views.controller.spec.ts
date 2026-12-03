@@ -83,11 +83,6 @@ describe('PortfolioSavedViewsController', () => {
     );
   });
 
-  console.log(
-    'Reflect.getMetadata(REQUIRE_FEATURE_KEY, PortfolioSavedViewsController):',
-    Reflect.getMetadata(REQUIRE_FEATURE_KEY, PortfolioSavedViewsController),
-  );
-
   it('needs the portfolios licence feature for every route', () => {
     expect(
       Reflect.getMetadata(REQUIRE_FEATURE_KEY, PortfolioSavedViewsController),
