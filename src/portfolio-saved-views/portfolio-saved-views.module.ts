@@ -10,5 +10,5 @@ import { PortfolioSavedViewsService } from './portfolio-saved-views.service';
   controllers: [PortfolioSavedViewsController],
   providers: [PortfolioSavedViewsService, PortfolioGanttSavedViewRepository],
   exports: [PortfolioSavedViewsService],
-})
+}).     
 export class PortfolioSavedViewsModule {}
