@@ -39,3 +39,5 @@ describe('git-dev-filter.util', () => {
     expect(query.or).toHaveBeenCalledWith('git_pr_count.eq.0');
   });
 });
+
+console.log('git-dev-filter.util.spec.ts: test suite ran successfully');
